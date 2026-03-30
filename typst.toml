@@ -1,0 +1,15 @@
+[package]
+name = "wego-book"
+version = "0.1.0"
+compiler = "0.14.1"
+entrypoint = "lib/lib.typ"
+authors = ["WeGo Robotics"]
+license = "MIT"
+description = "WeGo Robotics 기술 문서 및 교재 제작을 위한 Typst 템플릿"
+keywords = ["book", "robotics", "wego", "korean"]
+categories = ["book"]
+
+[template]
+path = "template"
+entrypoint = "main.typ"
+thumbnail = "thumbnail.png"

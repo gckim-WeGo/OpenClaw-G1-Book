@@ -1,0 +1,10 @@
+# Typst 빌드 결과물
+*.pdf
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 에디터
+.vscode/
+*.swp
